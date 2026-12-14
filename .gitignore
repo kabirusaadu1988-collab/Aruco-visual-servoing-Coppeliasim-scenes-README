@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+*.ttt~
+captured_target_*.png
